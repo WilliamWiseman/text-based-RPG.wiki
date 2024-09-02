@@ -4,5 +4,5 @@
     * create weapons
     * create moves
     * create HTML displays
-    *create fight code
+    * create fight code
     * create fight visuals
