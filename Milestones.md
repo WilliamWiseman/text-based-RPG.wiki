@@ -1,3 +1,4 @@
-* Create Creatures
-     * create factory
-* Create Moves
+* Milestone 1
+    * create creatures
+    * create weapons
+    * create moves
