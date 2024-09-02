@@ -1,3 +1,3 @@
 * Create Creatures
-     * create factor
+     * create factory
 * Create Moves
